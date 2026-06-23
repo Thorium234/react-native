@@ -41,3 +41,16 @@ example
 # generated native folders
 /ios
 /android
+
+
+AGENTS.md
+expo-env.d.ts
+#package-lock.json  
+CLAUDE.md  
+app.json   latest         package.json       tsconfig.json
+ assets     
+node_modules   
+#scripts
+
+.env
+.snapshots
